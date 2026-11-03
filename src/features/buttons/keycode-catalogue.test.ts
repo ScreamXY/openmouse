@@ -23,6 +23,8 @@ test('catalogue covers every supported named code once per binding, without offe
 test('search finds human names, short VIA aliases, expressions and localized labels', () => {
   assert.equal(searchKeycodes('mission control', 'mac', label).length, 2);
   assert.equal(searchKeycodes('kc_mctl', 'all', label)[0].code, 'KC_MISSION_CONTROL');
+  assert.deepEqual(searchKeycodes('spotlight', 'mac', label).map((choice) => choice.code), ['KC_WWW_SEARCH', 'LGUI(KC_SPACE)']);
+  assert.equal(searchKeycodes('KC_WSCH', 'all', label)[0].label, 'catalog.spotlight');
   assert.equal(searchKeycodes('volume', 'media', label).length, 2);
   assert.equal(searchKeycodes('KC_VOLU', 'all', label)[0].label, 'prof.volUp');
   assert.equal(searchKeycodes('LCTL(KC_LEFT)', 'all', label)[0].label, 'catalog.spaceLeft');
@@ -32,10 +34,14 @@ test('search finds human names, short VIA aliases, expressions and localized lab
   assert.equal(searchKeycodes('expose', 'mac', localized)[0].code, 'LCTL(KC_DOWN)');
 });
 
-test('Mac presets encode the expected consumer usages and keyboard shortcuts', () => {
+test('Mac and system presets encode the expected consumer usages and keyboard shortcuts', () => {
   const expected = [
     ['catalog.missionControl', { kind: 'consumer', usage: 0x029f }],
     ['catalog.launchpad', { kind: 'consumer', usage: 0x02a0 }],
+    ['catalog.spotlight', { kind: 'consumer', usage: 0x0221 }],
+    ['catalog.commandSpace', { kind: 'keyboard', key: 0x2c, modifiers: 8 }],
+    ['catalog.assistant', { kind: 'consumer', usage: 0x01cb }],
+    ['catalog.controlPanel', { kind: 'consumer', usage: 0x019f }],
     ['catalog.spaceLeft', { kind: 'keyboard', key: 0x50, modifiers: 1 }],
     ['catalog.spaceRight', { kind: 'keyboard', key: 0x4f, modifiers: 1 }],
     ['catalog.windowNext', { kind: 'keyboard', key: 0x35, modifiers: 8 }],

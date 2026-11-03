@@ -22,8 +22,9 @@ setting.
 The editor has a searchable catalogue with **Mac**, **Media**, **Keyboard**,
 **Mouse** and **Special** categories. Search by action name, full keycode or short
 alias, such as `KC_MCTL`. Choosing an entry fills the keycode field. The catalogue
-includes Mission Control, Launchpad, Spaces, window and app switching, volume,
-playback, F1–F24 and modifier-only Hyper and Meh. QMK firmware functions are not
+includes Mission Control, Launchpad, Spotlight, Spaces, window and app switching,
+volume, playback, brightness, assistant, control panel, F1–F24 and modifier-only
+Hyper and Meh. QMK firmware functions are not
 offered. Mac shortcuts depend on your shortcut settings and keyboard layout.
 
 Normal and G-Shift assignments use the same editor. Left and right click stay
@@ -65,6 +66,8 @@ universal swipe navigation.
 | `KC_RALT` | Right Alt, with no other key |
 | `KC_MCTL` | Mission Control consumer usage `0x029F` |
 | `KC_LPAD` | Launchpad consumer usage `0x02A0` |
+| `KC_WSCH` | Spotlight: consumer usage `0x0221` (AC Search), the same as Apple's F4 key |
+| `LGUI(KC_SPACE)` | Cmd + Space, which opens Spotlight unless another app, such as Raycast, uses that shortcut |
 | `LCTL(KC_LEFT)`, `LCTL(KC_RIGHT)` | Previous/next Space with the usual Mac shortcuts |
 | `LGUI(KC_GRAVE)` | Next window in the current app with the usual Mac shortcut |
 | `KC_MPLY` | Play/pause consumer usage `0x00CD` |

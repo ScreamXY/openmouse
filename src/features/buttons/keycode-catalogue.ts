@@ -13,6 +13,8 @@ export interface KeycodeChoice {
 const presets: Array<[string, KeycodeCategory, I18nKey]> = [
   ['KC_MISSION_CONTROL', 'mac', 'catalog.missionControl'],
   ['KC_LAUNCHPAD', 'mac', 'catalog.launchpad'],
+  // AC Search, the usage Apple's own F4 key sends. Cmd + Space below is whatever that shortcut is bound to.
+  ['KC_WWW_SEARCH', 'mac', 'catalog.spotlight'],
   ['LCTL(KC_LEFT)', 'mac', 'catalog.spaceLeft'],
   ['LCTL(KC_RIGHT)', 'mac', 'catalog.spaceRight'],
   ['LGUI(KC_GRAVE)', 'mac', 'catalog.windowNext'],
@@ -21,7 +23,7 @@ const presets: Array<[string, KeycodeCategory, I18nKey]> = [
   ['LGUI(LSFT(KC_TAB))', 'mac', 'catalog.appPrevious'],
   ['LCTL(KC_UP)', 'mac', 'catalog.missionShortcut'],
   ['LCTL(KC_DOWN)', 'mac', 'catalog.appExpose'],
-  ['LGUI(KC_SPACE)', 'mac', 'catalog.spotlight'],
+  ['LGUI(KC_SPACE)', 'mac', 'catalog.commandSpace'],
   ['LGUI(KC_C)', 'mac', 'catalog.copy'], ['LGUI(KC_V)', 'mac', 'catalog.paste'],
   ['LGUI(KC_X)', 'mac', 'catalog.cut'], ['LGUI(KC_Z)', 'mac', 'catalog.undo'],
   ['LGUI(LSFT(KC_Z))', 'mac', 'catalog.redo'], ['LGUI(KC_A)', 'mac', 'catalog.selectAll'],
@@ -41,6 +43,7 @@ const presets: Array<[string, KeycodeCategory, I18nKey]> = [
   ['PROFILE_PREV', 'mouse', 'catalog.profilePrevious'], ['PROFILE_CYCLE', 'mouse', 'catalog.profileCycle'],
   ['BATTERY', 'mouse', 'adv.batteryIndicator'], ['TILT_LEFT', 'mouse', 'catalog.tiltLeft'],
   ['TILT_RIGHT', 'mouse', 'catalog.tiltRight'], ['KC_NO', 'mouse', 'tmr.disabled'],
+  ['KC_ASSISTANT', 'special', 'catalog.assistant'], ['KC_CONTROL_PANEL', 'special', 'catalog.controlPanel'],
   ['HYPR(KC_NO)', 'special', 'catalog.hyper'], ['MEH(KC_NO)', 'special', 'catalog.meh'],
   ['LCTL(KC_C)', 'special', 'catalog.copy'], ['LCTL(KC_V)', 'special', 'catalog.paste'],
   ['LCTL(KC_X)', 'special', 'catalog.cut'], ['LCTL(KC_Z)', 'special', 'catalog.undo'],

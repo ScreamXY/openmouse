@@ -10,7 +10,8 @@ and profile settings.
 - Direct keycode input such as `KC_F13`, `LCTL(KC_C)` and `HYPR(KC_NO)` for both
   Normal and G-Shift assignments.
 - A searchable catalogue of Mac shortcuts, media controls, keyboard keys and mouse
-  actions, including Mission Control, Launchpad, Spaces and window switching.
+  actions, including Mission Control, Launchpad, Spotlight, Spaces and window
+  switching.
 - Physical G502 X button labels instead of treating storage slots as G-numbers.
 
 See the [keycode editor notes](docs/keycode-editor.md) for supported codes, limits
