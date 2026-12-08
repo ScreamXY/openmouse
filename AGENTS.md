@@ -91,3 +91,8 @@ capabilities onto the UI (`src/device/controller.ts`, `src/device/traits.ts`) an
 
 `src/features/hardware-test/supported-devices-data.ts` is generated from the website's table
 (`openmouse-landing-page/src/data/supported-mice.ts`). Don't edit it by hand; run the sync script.
+
+## Package installs
+
+- Only install package versions that are at least 7 days old. `.npmrc` sets `min-release-age=7` for npm.
+- Do not turn this off to get a fix faster. If no patched version is old enough yet, use an override to an older patched version, or wait.
